@@ -35,7 +35,7 @@ foreach ($name in "IMO_KEYSTORE_FILE", "IMO_KEYSTORE_PASSWORD", "IMO_KEY_ALIAS")
 if (-not $env:IMO_KEY_PASSWORD) { $env:IMO_KEY_PASSWORD = $env:IMO_KEYSTORE_PASSWORD }
 
 $version = (Get-Content (Join-Path $repo "app.json") -Raw | ConvertFrom-Json).expo.version
-Write-Host "Building ìmọ̀ $version into $BuildRoot"
+Write-Host "Building imo $version into $BuildRoot"
 
 if (-not $SkipSync) {
     Write-Host "Mirroring source to $BuildRoot ..."
