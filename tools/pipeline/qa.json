@@ -1,0 +1,1870 @@
+{
+  "generatedAt": "2026-12-09T20:10:07.606Z",
+  "documents": {
+    "total": 58,
+    "failed": [],
+    "repairs": [
+      {
+        "index": 0,
+        "attempt": 1,
+        "kind": "closed-truncated-document"
+      },
+      {
+        "kind": "option-key",
+        "id": "bio34",
+        "restored": "D"
+      },
+      {
+        "kind": "option-key",
+        "id": "bio126",
+        "restored": "D"
+      },
+      {
+        "kind": "option-key",
+        "id": "lit104",
+        "restored": "D"
+      },
+      {
+        "kind": "option-key",
+        "id": "phy134",
+        "restored": "E"
+      },
+      {
+        "kind": "option-key",
+        "id": "phy173",
+        "restored": "D"
+      }
+    ]
+  },
+  "questionsRead": 2847,
+  "packed": 2847,
+  "quarantined": 0,
+  "issues": [
+    {
+      "type": "duplicate-text",
+      "id": "agr135",
+      "duplicateOf": "agr68",
+      "text": "Which of the following is a plantation crop?"
+    },
+    {
+      "type": "duplicate-text",
+      "id": "bio25",
+      "duplicateOf": "agr140",
+      "text": "The study of the relationship between organisms and their environment "
+    },
+    {
+      "type": "duplicate-text",
+      "id": "bio65",
+      "duplicateOf": "agr14",
+      "text": "Which of the following is a method of soil conservation?"
+    },
+    {
+      "type": "duplicate-text",
+      "id": "bio129",
+      "duplicateOf": "bio15",
+      "text": "Which of the following is an example of a social insect?"
+    },
+    {
+      "type": "duplicate-text",
+      "id": "bio145",
+      "duplicateOf": "bio72",
+      "text": "Which of the following is a function of the mammalian skin?"
+    },
+    {
+      "type": "duplicate-text",
+      "id": "bio194",
+      "duplicateOf": "bio55",
+      "text": "Which of the following is a function of the spinal cord?"
+    },
+    {
+      "type": "duplicate-text",
+      "id": "bio_v2_7",
+      "duplicateOf": "bio22",
+      "text": "Which of the following is a function of the liver?"
+    },
+    {
+      "type": "duplicate-text",
+      "id": "bio_v2_21",
+      "duplicateOf": "bio47",
+      "text": "Which of the following is a primary consumer?"
+    },
+    {
+      "type": "duplicate-text",
+      "id": "bio_v2_34",
+      "duplicateOf": "bio22",
+      "text": "Which of the following is a function of the liver?"
+    },
+    {
+      "type": "duplicate-text",
+      "id": "bio_v2_36",
+      "duplicateOf": "bio15",
+      "text": "Which of the following is an example of a social insect?"
+    },
+    {
+      "type": "duplicate-text",
+      "id": "bio_v2_50",
+      "duplicateOf": "bio59",
+      "text": "The structural and functional unit of life is the"
+    },
+    {
+      "type": "duplicate-text",
+      "id": "bio_v2_56",
+      "duplicateOf": "bio68",
+      "text": "The part of the eye that regulates the amount of light entering is the"
+    },
+    {
+      "type": "duplicate-text",
+      "id": "bio_v2_57",
+      "duplicateOf": "bio69",
+      "text": "Which of the following is an example of a physiological variation?"
+    },
+    {
+      "type": "duplicate-text",
+      "id": "bio_v2_59",
+      "duplicateOf": "bio20",
+      "text": "The process of maintaining a constant internal environment is"
+    },
+    {
+      "type": "duplicate-text",
+      "id": "bio_v2_69",
+      "duplicateOf": "bio11",
+      "text": "A dry dehiscent fruit which breaks up into one-seeded parts is a"
+    },
+    {
+      "type": "duplicate-text",
+      "id": "bio_v2_75",
+      "duplicateOf": "bio24",
+      "text": "Which of the following is a characteristic of wind-pollinated flowers?"
+    },
+    {
+      "type": "duplicate-text",
+      "id": "bio_v2_80",
+      "duplicateOf": "bio_v2_39",
+      "text": "Which of the following is a function of the skeleton?"
+    },
+    {
+      "type": "duplicate-text",
+      "id": "bio_v2_81",
+      "duplicateOf": "agr140",
+      "text": "The study of the relationship between organisms and their environment "
+    },
+    {
+      "type": "duplicate-text",
+      "id": "bio_v2_84",
+      "duplicateOf": "bio138",
+      "text": "Which of the following describes a parasite?"
+    },
+    {
+      "type": "duplicate-text",
+      "id": "bio_v2_95",
+      "duplicateOf": "bio57",
+      "text": "Which of the following is an example of an infectious disease?"
+    },
+    {
+      "type": "duplicate-text",
+      "id": "bio_v2_102",
+      "duplicateOf": "bio136",
+      "text": "Which of the following is a function of the amniotic fluid in mammals?"
+    },
+    {
+      "type": "duplicate-text",
+      "id": "bio_v2_104",
+      "duplicateOf": "bio93",
+      "text": "Which of the following is an example of a flightless bird?"
+    },
+    {
+      "type": "duplicate-text",
+      "id": "bio_v2_114",
+      "duplicateOf": "bio113",
+      "text": "Which of the following is a function of the mammalian liver?"
+    },
+    {
+      "type": "duplicate-text",
+      "id": "bio_v2_115",
+      "duplicateOf": "bio196",
+      "text": "The basic unit of classification of living things is the"
+    },
+    {
+      "type": "duplicate-text",
+      "id": "bio_v2_124",
+      "duplicateOf": "bio161",
+      "text": "Which of the following is an example of an endoskeleton?"
+    },
+    {
+      "type": "duplicate-text",
+      "id": "bio_v2_126",
+      "duplicateOf": "agr14",
+      "text": "Which of the following is a method of soil conservation?"
+    },
+    {
+      "type": "duplicate-text",
+      "id": "bio_v2_135",
+      "duplicateOf": "bio171",
+      "text": "The movement of impulses across a synapse is mediated by"
+    },
+    {
+      "type": "duplicate-text",
+      "id": "bio_v2_146",
+      "duplicateOf": "bio72",
+      "text": "Which of the following is a function of the mammalian skin?"
+    },
+    {
+      "type": "duplicate-text",
+      "id": "bio_v2_147",
+      "duplicateOf": "bio78",
+      "text": "The part of the plant that grows towards water is the"
+    },
+    {
+      "type": "duplicate-text",
+      "id": "bio_v2_154",
+      "duplicateOf": "bio55",
+      "text": "Which of the following is a function of the spinal cord?"
+    },
+    {
+      "type": "duplicate-text",
+      "id": "bio_v2_156",
+      "duplicateOf": "bio126",
+      "text": "Which of the following is a function of the large intestine?"
+    },
+    {
+      "type": "duplicate-text",
+      "id": "bio_v2_172",
+      "duplicateOf": "bio72",
+      "text": "Which of the following is a function of the mammalian skin?"
+    },
+    {
+      "type": "duplicate-text",
+      "id": "bio_v2_178",
+      "duplicateOf": "bio_v2_63",
+      "text": "Which of the following is a function of the white blood cells?"
+    },
+    {
+      "type": "duplicate-text",
+      "id": "bio_v2_179",
+      "duplicateOf": "bio175",
+      "text": "The association between a cattle egret and a cow is an example of"
+    },
+    {
+      "type": "duplicate-text",
+      "id": "bio_v2_183",
+      "duplicateOf": "bio59",
+      "text": "The structural and functional unit of life is the"
+    },
+    {
+      "type": "duplicate-text",
+      "id": "bio_v2_184",
+      "duplicateOf": "bio_v2_17",
+      "text": "Which of the following is an example of a simple fruit?"
+    },
+    {
+      "type": "duplicate-text",
+      "id": "bio_v2_188",
+      "duplicateOf": "bio_v2_144",
+      "text": "Which of the following is a characteristic of a dicotyledonous plant?"
+    },
+    {
+      "type": "duplicate-text",
+      "id": "bio_v2_189",
+      "duplicateOf": "bio_v2_38",
+      "text": "The site of protein synthesis in a cell is the"
+    },
+    {
+      "type": "duplicate-text",
+      "id": "bio_v2_190",
+      "duplicateOf": "bio22",
+      "text": "Which of the following is a function of the liver?"
+    },
+    {
+      "type": "duplicate-text",
+      "id": "bio_v2_192",
+      "duplicateOf": "bio69",
+      "text": "Which of the following is an example of a physiological variation?"
+    },
+    {
+      "type": "duplicate-text",
+      "id": "bio_v2_195",
+      "duplicateOf": "bio196",
+      "text": "The basic unit of classification of living things is the"
+    },
+    {
+      "type": "duplicate-text",
+      "id": "bio_v2_196",
+      "duplicateOf": "bio15",
+      "text": "Which of the following is an example of a social insect?"
+    },
+    {
+      "type": "duplicate-text",
+      "id": "bio_v2_198",
+      "duplicateOf": "bio_v2_39",
+      "text": "Which of the following is a function of the skeleton?"
+    },
+    {
+      "type": "duplicate-text",
+      "id": "chem130",
+      "duplicateOf": "chem8",
+      "text": "Which of the following is a physical change?"
+    },
+    {
+      "type": "duplicate-text",
+      "id": "com150",
+      "duplicateOf": "com14",
+      "text": "Which of the following is an aid to trade?"
+    },
+    {
+      "type": "duplicate-text",
+      "id": "eco13",
+      "duplicateOf": "com56",
+      "text": "The main objective of the Organization of Petroleum Exporting Countrie"
+    },
+    {
+      "type": "duplicate-text",
+      "id": "eco37",
+      "duplicateOf": "com19",
+      "text": "Which of the following is a barrier to international trade?"
+    },
+    {
+      "type": "duplicate-text",
+      "id": "eco42",
+      "duplicateOf": "com106",
+      "text": "The main reason for the existence of the consumer protection agency is"
+    },
+    {
+      "type": "duplicate-text",
+      "id": "eco46",
+      "duplicateOf": "com46",
+      "text": "International trade takes place as a result of"
+    },
+    {
+      "type": "duplicate-text",
+      "id": "eco56",
+      "duplicateOf": "com92",
+      "text": "Which of the following is a function of a commercial bank?"
+    },
+    {
+      "type": "duplicate-text",
+      "id": "eco101",
+      "duplicateOf": "com101",
+      "text": "The price at which a country's currency is exchanged for another is th"
+    },
+    {
+      "type": "duplicate-text",
+      "id": "eco102",
+      "duplicateOf": "com102",
+      "text": "Which of the following is a function of the Nigerian Export Promotion "
+    },
+    {
+      "type": "duplicate-text",
+      "id": "eco103",
+      "duplicateOf": "com103",
+      "text": "A formal invitation to the public to buy shares in a company is contai"
+    },
+    {
+      "type": "duplicate-text",
+      "id": "eco104",
+      "duplicateOf": "com104",
+      "text": "The concept of 'Caveat Emptor' means"
+    },
+    {
+      "type": "duplicate-text",
+      "id": "eco105",
+      "duplicateOf": "com105",
+      "text": "The most flexible mode of transport for door-to-door delivery is"
+    },
+    {
+      "type": "duplicate-text",
+      "id": "eco106",
+      "duplicateOf": "com106",
+      "text": "The main reason for the existence of the consumer protection agency is"
+    },
+    {
+      "type": "duplicate-text",
+      "id": "eco107",
+      "duplicateOf": "com107",
+      "text": "Which of the following is a long-term source of business finance?"
+    },
+    {
+      "type": "duplicate-text",
+      "id": "eco108",
+      "duplicateOf": "com108",
+      "text": "The principle of indemnity in insurance aims to"
+    },
+    {
+      "type": "duplicate-text",
+      "id": "eco109",
+      "duplicateOf": "com109",
+      "text": "The person who manages the day-to-day activities of a cooperative soci"
+    },
+    {
+      "type": "duplicate-text",
+      "id": "eco110",
+      "duplicateOf": "com110",
+      "text": "A trade agreement between two countries is known as"
+    },
+    {
+      "type": "duplicate-text",
+      "id": "eco111",
+      "duplicateOf": "com111",
+      "text": "The document that serves as proof of payment into a bank account is a"
+    },
+    {
+      "type": "duplicate-text",
+      "id": "eco112",
+      "duplicateOf": "com112",
+      "text": "Which of the following is an advantage of a departmental store?"
+    },
+    {
+      "type": "duplicate-text",
+      "id": "eco113",
+      "duplicateOf": "com113",
+      "text": "The process of a company buying another company by purchasing its shar"
+    },
+    {
+      "type": "duplicate-text",
+      "id": "eco114",
+      "duplicateOf": "com114",
+      "text": "A tax levied on a specific volume of goods imported is"
+    },
+    {
+      "type": "duplicate-text",
+      "id": "eco116",
+      "duplicateOf": "com116",
+      "text": "Which of the following is a component of the marketing mix?"
+    },
+    {
+      "type": "duplicate-text",
+      "id": "eco117",
+      "duplicateOf": "com117",
+      "text": "The act of buying goods with the intention of selling them later at a "
+    },
+    {
+      "type": "duplicate-text",
+      "id": "eco118",
+      "duplicateOf": "com118",
+      "text": "The bank account that pays the highest rate of interest is the"
+    },
+    {
+      "type": "duplicate-text",
+      "id": "eco119",
+      "duplicateOf": "com119",
+      "text": "A contract of insurance must be based on the principle of"
+    },
+    {
+      "type": "duplicate-text",
+      "id": "eco120",
+      "duplicateOf": "com120",
+      "text": "Which mode of transport is best for carrying perishable goods over ver"
+    },
+    {
+      "type": "duplicate-text",
+      "id": "eco121",
+      "duplicateOf": "com121",
+      "text": "The difference between the total value of visible exports and visible "
+    },
+    {
+      "type": "duplicate-text",
+      "id": "eco122",
+      "duplicateOf": "com122",
+      "text": "A middleman who represents a manufacturer in a foreign country is a/an"
+    },
+    {
+      "type": "duplicate-text",
+      "id": "eco123",
+      "duplicateOf": "com123",
+      "text": "The capital owned by the shareholders of a company is the"
+    },
+    {
+      "type": "duplicate-text",
+      "id": "eco124",
+      "duplicateOf": "com124",
+      "text": "The document that summarizes the financial position of a business at a"
+    },
+    {
+      "type": "duplicate-text",
+      "id": "eco125",
+      "duplicateOf": "com125",
+      "text": "Which of the following is a function of a trade association?"
+    },
+    {
+      "type": "duplicate-text",
+      "id": "eco126",
+      "duplicateOf": "com126",
+      "text": "The most effective method of advertising industrial goods is through"
+    },
+    {
+      "type": "duplicate-text",
+      "id": "eco127",
+      "duplicateOf": "com127",
+      "text": "A situation where a firm controls the entire supply of a product is a"
+    },
+    {
+      "type": "duplicate-text",
+      "id": "eco128",
+      "duplicateOf": "com128",
+      "text": "The process of a business moving some of its activities to another cou"
+    },
+    {
+      "type": "duplicate-text",
+      "id": "eco129",
+      "duplicateOf": "com129",
+      "text": "The document sent to a customer by a bank showing transactions over a "
+    },
+    {
+      "type": "duplicate-text",
+      "id": "eco130",
+      "duplicateOf": "com130",
+      "text": "Which of the following insurance risks can be covered by life assuranc"
+    },
+    {
+      "type": "duplicate-text",
+      "id": "eco131",
+      "duplicateOf": "com131",
+      "text": "The primary objective of the World Trade Organization is to"
+    },
+    {
+      "type": "duplicate-text",
+      "id": "eco132",
+      "duplicateOf": "com132",
+      "text": "A document issued by a seller to a buyer for goods returned is a"
+    },
+    {
+      "type": "duplicate-text",
+      "id": "eco133",
+      "duplicateOf": "com133",
+      "text": "The type of communication that occurs between people at the same level"
+    },
+    {
+      "type": "duplicate-text",
+      "id": "eco134",
+      "duplicateOf": "com134",
+      "text": "Which of the following is a feature of a private limited company?"
+    },
+    {
+      "type": "duplicate-text",
+      "id": "eco135",
+      "duplicateOf": "com135",
+      "text": "The process of converting a public corporation into a private company "
+    },
+    {
+      "type": "duplicate-text",
+      "id": "eco136",
+      "duplicateOf": "com136",
+      "text": "A market for the purchase and sale of foreign currencies is the"
+    },
+    {
+      "type": "duplicate-text",
+      "id": "eco137",
+      "duplicateOf": "com137",
+      "text": "The management function that involves measuring performance against go"
+    },
+    {
+      "type": "duplicate-text",
+      "id": "eco138",
+      "duplicateOf": "com138",
+      "text": "The process of getting the consumer to buy a product through short-ter"
+    },
+    {
+      "type": "duplicate-text",
+      "id": "eco140",
+      "duplicateOf": "com140",
+      "text": "Which of the following is a function of money as a store of value?"
+    },
+    {
+      "type": "duplicate-text",
+      "id": "eco141",
+      "duplicateOf": "com141",
+      "text": "A situation where a person works for himself is"
+    },
+    {
+      "type": "duplicate-text",
+      "id": "eco142",
+      "duplicateOf": "com142",
+      "text": "The systematic examination of the books of accounts by an independent "
+    },
+    {
+      "type": "duplicate-text",
+      "id": "eco143",
+      "duplicateOf": "com143",
+      "text": "The person who undertakes the risk of a new business venture is a/an"
+    },
+    {
+      "type": "duplicate-text",
+      "id": "eco144",
+      "duplicateOf": "com144",
+      "text": "Which of the following is a feature of a sole proprietorship?"
+    },
+    {
+      "type": "duplicate-text",
+      "id": "eco145",
+      "duplicateOf": "com145",
+      "text": "The most important factor in choosing a mode of transport for high-val"
+    },
+    {
+      "type": "duplicate-text",
+      "id": "eco146",
+      "duplicateOf": "com146",
+      "text": "A document issued by the carrier showing the details of goods on board"
+    },
+    {
+      "type": "duplicate-text",
+      "id": "eco147",
+      "duplicateOf": "com147",
+      "text": "The process of a country increasing its exports and decreasing its imp"
+    },
+    {
+      "type": "duplicate-text",
+      "id": "eco148",
+      "duplicateOf": "com148",
+      "text": "The insurance principle which prevents the insured from profiting from"
+    },
+    {
+      "type": "duplicate-text",
+      "id": "eco149",
+      "duplicateOf": "com149",
+      "text": "A market for existing government securities and company shares is the"
+    },
+    {
+      "type": "duplicate-text",
+      "id": "eco150",
+      "duplicateOf": "com14",
+      "text": "Which of the following is an aid to trade?"
+    },
+    {
+      "type": "duplicate-id",
+      "original": "eng48",
+      "assigned": "eng48-2",
+      "text": "Choose the word or phrase which is opposite in meaning: The man is ver"
+    },
+    {
+      "type": "duplicate-id",
+      "original": "eng31",
+      "assigned": "eng31-2",
+      "text": "Choose the expression or word which best completes: The manager was .."
+    },
+    {
+      "type": "duplicate-text",
+      "id": "eng31-2",
+      "duplicateOf": "eng31",
+      "text": "Choose the expression or word which best completes: The manager was .."
+    },
+    {
+      "type": "duplicate-id",
+      "original": "eng32",
+      "assigned": "eng32-2",
+      "text": "Choose the expression or word which best completes: The students were "
+    },
+    {
+      "type": "duplicate-text",
+      "id": "eng32-2",
+      "duplicateOf": "eng32",
+      "text": "Choose the expression or word which best completes: The students were "
+    },
+    {
+      "type": "duplicate-id",
+      "original": "eng33",
+      "assigned": "eng33-2",
+      "text": "Choose the word or phrase which is nearest in meaning: His jail terms "
+    },
+    {
+      "type": "duplicate-text",
+      "id": "eng33-2",
+      "duplicateOf": "eng33",
+      "text": "Choose the word or phrase which is nearest in meaning: His jail terms "
+    },
+    {
+      "type": "duplicate-id",
+      "original": "eng34",
+      "assigned": "eng34-2",
+      "text": "Choose the word or phrase which is nearest in meaning: There is some o"
+    },
+    {
+      "type": "duplicate-text",
+      "id": "eng34-2",
+      "duplicateOf": "eng34",
+      "text": "Choose the word or phrase which is nearest in meaning: There is some o"
+    },
+    {
+      "type": "duplicate-id",
+      "original": "eng35",
+      "assigned": "eng35-2",
+      "text": "Choose the word or phrase which is nearest in meaning: The bill has to"
+    },
+    {
+      "type": "duplicate-text",
+      "id": "eng35-2",
+      "duplicateOf": "eng35",
+      "text": "Choose the word or phrase which is nearest in meaning: The bill has to"
+    },
+    {
+      "type": "duplicate-id",
+      "original": "eng36",
+      "assigned": "eng36-2",
+      "text": "Choose the word or phrase which is nearest in meaning: All his plans f"
+    },
+    {
+      "type": "duplicate-text",
+      "id": "eng36-2",
+      "duplicateOf": "eng36",
+      "text": "Choose the word or phrase which is nearest in meaning: All his plans f"
+    },
+    {
+      "type": "duplicate-id",
+      "original": "eng37",
+      "assigned": "eng37-2",
+      "text": "Choose the word or phrase which is nearest in meaning: The balance she"
+    },
+    {
+      "type": "duplicate-text",
+      "id": "eng37-2",
+      "duplicateOf": "eng37",
+      "text": "Choose the word or phrase which is nearest in meaning: The balance she"
+    },
+    {
+      "type": "duplicate-id",
+      "original": "eng38",
+      "assigned": "eng38-2",
+      "text": "Choose the word or phrase which is nearest in meaning: He was appointe"
+    },
+    {
+      "type": "duplicate-text",
+      "id": "eng38-2",
+      "duplicateOf": "eng38",
+      "text": "Choose the word or phrase which is nearest in meaning: He was appointe"
+    },
+    {
+      "type": "duplicate-id",
+      "original": "eng39",
+      "assigned": "eng39-2",
+      "text": "Choose the word or phrase which is nearest in meaning: The result of h"
+    },
+    {
+      "type": "duplicate-text",
+      "id": "eng39-2",
+      "duplicateOf": "eng39",
+      "text": "Choose the word or phrase which is nearest in meaning: The result of h"
+    },
+    {
+      "type": "duplicate-id",
+      "original": "eng40",
+      "assigned": "eng40-2",
+      "text": "Choose the word or phrase which is nearest in meaning: Being an optimi"
+    },
+    {
+      "type": "duplicate-text",
+      "id": "eng40-2",
+      "duplicateOf": "eng40",
+      "text": "Choose the word or phrase which is nearest in meaning: Being an optimi"
+    },
+    {
+      "type": "duplicate-id",
+      "original": "eng41",
+      "assigned": "eng41-2",
+      "text": "Choose the word or phrase which is nearest in meaning: The state gover"
+    },
+    {
+      "type": "duplicate-text",
+      "id": "eng41-2",
+      "duplicateOf": "eng41",
+      "text": "Choose the word or phrase which is nearest in meaning: The state gover"
+    },
+    {
+      "type": "duplicate-id",
+      "original": "eng42",
+      "assigned": "eng42-2",
+      "text": "Choose the word or phrase which is nearest in meaning: The traffic sit"
+    },
+    {
+      "type": "duplicate-text",
+      "id": "eng42-2",
+      "duplicateOf": "eng42",
+      "text": "Choose the word or phrase which is nearest in meaning: The traffic sit"
+    },
+    {
+      "type": "duplicate-id",
+      "original": "eng43",
+      "assigned": "eng43-2",
+      "text": "Choose the word or phrase which is nearest in meaning: Mrs. Dada has b"
+    },
+    {
+      "type": "duplicate-text",
+      "id": "eng43-2",
+      "duplicateOf": "eng43",
+      "text": "Choose the word or phrase which is nearest in meaning: Mrs. Dada has b"
+    },
+    {
+      "type": "duplicate-id",
+      "original": "eng44",
+      "assigned": "eng44-2",
+      "text": "Choose the word or phrase which is opposite in meaning: The man was ve"
+    },
+    {
+      "type": "duplicate-text",
+      "id": "eng44-2",
+      "duplicateOf": "eng44",
+      "text": "Choose the word or phrase which is opposite in meaning: The man was ve"
+    },
+    {
+      "type": "duplicate-id",
+      "original": "eng45",
+      "assigned": "eng45-2",
+      "text": "Choose the word or phrase which is opposite in meaning: The meeting wa"
+    },
+    {
+      "type": "duplicate-text",
+      "id": "eng45-2",
+      "duplicateOf": "eng45",
+      "text": "Choose the word or phrase which is opposite in meaning: The meeting wa"
+    },
+    {
+      "type": "duplicate-id",
+      "original": "eng46",
+      "assigned": "eng46-2",
+      "text": "Choose the word or phrase which is opposite in meaning: He is quite an"
+    },
+    {
+      "type": "duplicate-text",
+      "id": "eng46-2",
+      "duplicateOf": "eng46",
+      "text": "Choose the word or phrase which is opposite in meaning: He is quite an"
+    },
+    {
+      "type": "duplicate-id",
+      "original": "eng47",
+      "assigned": "eng47-2",
+      "text": "Choose the word or phrase which is opposite in meaning: The water is v"
+    },
+    {
+      "type": "duplicate-text",
+      "id": "eng47-2",
+      "duplicateOf": "eng47",
+      "text": "Choose the word or phrase which is opposite in meaning: The water is v"
+    },
+    {
+      "type": "duplicate-id",
+      "original": "eng48",
+      "assigned": "eng48-3",
+      "text": "Choose the word or phrase which is opposite in meaning: The man is ver"
+    },
+    {
+      "type": "duplicate-text",
+      "id": "eng48-3",
+      "duplicateOf": "eng48-2",
+      "text": "Choose the word or phrase which is opposite in meaning: The man is ver"
+    },
+    {
+      "type": "duplicate-id",
+      "original": "eng49",
+      "assigned": "eng49-2",
+      "text": "Choose the word or phrase which is opposite in meaning: The road is ve"
+    },
+    {
+      "type": "duplicate-text",
+      "id": "eng49-2",
+      "duplicateOf": "eng49",
+      "text": "Choose the word or phrase which is opposite in meaning: The road is ve"
+    },
+    {
+      "type": "duplicate-id",
+      "original": "eng50",
+      "assigned": "eng50-2",
+      "text": "Choose the word or phrase which is opposite in meaning: The teacher is"
+    },
+    {
+      "type": "duplicate-text",
+      "id": "eng50-2",
+      "duplicateOf": "eng50",
+      "text": "Choose the word or phrase which is opposite in meaning: The teacher is"
+    },
+    {
+      "type": "duplicate-id",
+      "original": "eng51",
+      "assigned": "eng51-2",
+      "text": "Choose the expression or word which best completes: The boy is very go"
+    },
+    {
+      "type": "duplicate-text",
+      "id": "eng51-2",
+      "duplicateOf": "eng51",
+      "text": "Choose the expression or word which best completes: The boy is very go"
+    },
+    {
+      "type": "duplicate-id",
+      "original": "eng52",
+      "assigned": "eng52-2",
+      "text": "Choose the expression or word which best completes: The man was charge"
+    },
+    {
+      "type": "duplicate-text",
+      "id": "eng52-2",
+      "duplicateOf": "eng52",
+      "text": "Choose the expression or word which best completes: The man was charge"
+    },
+    {
+      "type": "duplicate-id",
+      "original": "eng53",
+      "assigned": "eng53-2",
+      "text": "Choose the expression or word which best completes: The boy is very fo"
+    },
+    {
+      "type": "duplicate-text",
+      "id": "eng53-2",
+      "duplicateOf": "eng53",
+      "text": "Choose the expression or word which best completes: The boy is very fo"
+    },
+    {
+      "type": "duplicate-id",
+      "original": "eng54",
+      "assigned": "eng54-2",
+      "text": "Choose the expression or word which best completes: The man was very a"
+    },
+    {
+      "type": "duplicate-text",
+      "id": "eng54-2",
+      "duplicateOf": "eng54",
+      "text": "Choose the expression or word which best completes: The man was very a"
+    },
+    {
+      "type": "duplicate-id",
+      "original": "eng55",
+      "assigned": "eng55-2",
+      "text": "Choose the expression or word which best completes: The boy is very cl"
+    },
+    {
+      "type": "duplicate-text",
+      "id": "eng55-2",
+      "duplicateOf": "eng55",
+      "text": "Choose the expression or word which best completes: The boy is very cl"
+    },
+    {
+      "type": "duplicate-id",
+      "original": "eng56",
+      "assigned": "eng56-2",
+      "text": "PASSAGE: The great herald of things to come was Ezekiel... he predicte"
+    },
+    {
+      "type": "duplicate-text",
+      "id": "eng56-2",
+      "duplicateOf": "eng56",
+      "text": "PASSAGE: The great herald of things to come was Ezekiel... he predicte"
+    },
+    {
+      "type": "duplicate-id",
+      "original": "eng57",
+      "assigned": "eng57-2",
+      "text": "PASSAGE: [See Passage for ID eng56]\n\nQUESTION: in his work, Ezekiel"
+    },
+    {
+      "type": "duplicate-text",
+      "id": "eng57-2",
+      "duplicateOf": "eng57",
+      "text": "PASSAGE: [See Passage for ID eng56]\n\nQUESTION: in his work, Ezekiel"
+    },
+    {
+      "type": "duplicate-id",
+      "original": "eng58",
+      "assigned": "eng58-2",
+      "text": "PASSAGE: [See Passage for ID eng56]\n\nQUESTION: By and large critics of"
+    },
+    {
+      "type": "duplicate-text",
+      "id": "eng58-2",
+      "duplicateOf": "eng58",
+      "text": "PASSAGE: [See Passage for ID eng56]\n\nQUESTION: By and large critics of"
+    },
+    {
+      "type": "duplicate-id",
+      "original": "eng59",
+      "assigned": "eng59-2",
+      "text": "PASSAGE: [See Passage for ID eng56]\n\nQUESTION: when other prophetic bo"
+    },
+    {
+      "type": "duplicate-text",
+      "id": "eng59-2",
+      "duplicateOf": "eng59",
+      "text": "PASSAGE: [See Passage for ID eng56]\n\nQUESTION: when other prophetic bo"
+    },
+    {
+      "type": "duplicate-id",
+      "original": "eng60",
+      "assigned": "eng60-2",
+      "text": "PASSAGE: [See Passage for ID eng56]\n\nQUESTION: The account of Ezekiel'"
+    },
+    {
+      "type": "duplicate-text",
+      "id": "eng60-2",
+      "duplicateOf": "eng60",
+      "text": "PASSAGE: [See Passage for ID eng56]\n\nQUESTION: The account of Ezekiel'"
+    },
+    {
+      "type": "duplicate-id",
+      "original": "eng61",
+      "assigned": "eng61-2",
+      "text": "PASSAGE: ...Nigerian children are still subjected to severe physical a"
+    },
+    {
+      "type": "duplicate-text",
+      "id": "eng61-2",
+      "duplicateOf": "eng61",
+      "text": "PASSAGE: ...Nigerian children are still subjected to severe physical a"
+    },
+    {
+      "type": "duplicate-id",
+      "original": "eng62",
+      "assigned": "eng62-2",
+      "text": "PASSAGE: [See Passage for ID eng61]\n\nQUESTION: it is said that differe"
+    },
+    {
+      "type": "duplicate-text",
+      "id": "eng62-2",
+      "duplicateOf": "eng62",
+      "text": "PASSAGE: [See Passage for ID eng61]\n\nQUESTION: it is said that differe"
+    },
+    {
+      "type": "duplicate-id",
+      "original": "eng63",
+      "assigned": "eng63-2",
+      "text": "PASSAGE: [See Passage for ID eng61]\n\nQUESTION: since the training for "
+    },
+    {
+      "type": "duplicate-text",
+      "id": "eng63-2",
+      "duplicateOf": "eng63",
+      "text": "PASSAGE: [See Passage for ID eng61]\n\nQUESTION: since the training for "
+    },
+    {
+      "type": "duplicate-id",
+      "original": "eng64",
+      "assigned": "eng64-2",
+      "text": "PASSAGE: [See Passage for ID eng61]\n\nQUESTION: in spite of the fact th"
+    },
+    {
+      "type": "duplicate-text",
+      "id": "eng64-2",
+      "duplicateOf": "eng64",
+      "text": "PASSAGE: [See Passage for ID eng61]\n\nQUESTION: in spite of the fact th"
+    },
+    {
+      "type": "duplicate-id",
+      "original": "eng65",
+      "assigned": "eng65-2",
+      "text": "PASSAGE: [See Passage for ID eng61]\n\nQUESTION: unless the training of "
+    },
+    {
+      "type": "duplicate-text",
+      "id": "eng65-2",
+      "duplicateOf": "eng65",
+      "text": "PASSAGE: [See Passage for ID eng61]\n\nQUESTION: unless the training of "
+    },
+    {
+      "type": "duplicate-id",
+      "original": "eng66",
+      "assigned": "eng66-2",
+      "text": "Choose the expression or word which best completes: The man was very p"
+    },
+    {
+      "type": "duplicate-text",
+      "id": "eng66-2",
+      "duplicateOf": "eng66",
+      "text": "Choose the expression or word which best completes: The man was very p"
+    },
+    {
+      "type": "duplicate-id",
+      "original": "eng67",
+      "assigned": "eng67-2",
+      "text": "Choose the expression or word which best completes: The boy is very in"
+    },
+    {
+      "type": "duplicate-text",
+      "id": "eng67-2",
+      "duplicateOf": "eng67",
+      "text": "Choose the expression or word which best completes: The boy is very in"
+    },
+    {
+      "type": "duplicate-id",
+      "original": "eng68",
+      "assigned": "eng68-2",
+      "text": "Choose the expression or word which best completes: The man was very s"
+    },
+    {
+      "type": "duplicate-text",
+      "id": "eng68-2",
+      "duplicateOf": "eng68",
+      "text": "Choose the expression or word which best completes: The man was very s"
+    },
+    {
+      "type": "duplicate-id",
+      "original": "eng69",
+      "assigned": "eng69-2",
+      "text": "Choose the expression or word which best completes: The boy is very af"
+    },
+    {
+      "type": "duplicate-text",
+      "id": "eng69-2",
+      "duplicateOf": "eng69",
+      "text": "Choose the expression or word which best completes: The boy is very af"
+    },
+    {
+      "type": "duplicate-id",
+      "original": "eng70",
+      "assigned": "eng70-2",
+      "text": "Choose the expression or word which best completes: The man was very h"
+    },
+    {
+      "type": "duplicate-text",
+      "id": "eng70-2",
+      "duplicateOf": "eng70",
+      "text": "Choose the expression or word which best completes: The man was very h"
+    },
+    {
+      "type": "duplicate-id",
+      "original": "eng71",
+      "assigned": "eng71-2",
+      "text": "PASSAGE: ...rural-urban drift... causes most often mentioned are popul"
+    },
+    {
+      "type": "duplicate-text",
+      "id": "eng71-2",
+      "duplicateOf": "eng71",
+      "text": "PASSAGE: ...rural-urban drift... causes most often mentioned are popul"
+    },
+    {
+      "type": "duplicate-id",
+      "original": "eng72",
+      "assigned": "eng72-2",
+      "text": "PASSAGE: [See Passage for ID eng71]\n\nQUESTION: rural-urban drift resul"
+    },
+    {
+      "type": "duplicate-text",
+      "id": "eng72-2",
+      "duplicateOf": "eng72",
+      "text": "PASSAGE: [See Passage for ID eng71]\n\nQUESTION: rural-urban drift resul"
+    },
+    {
+      "type": "duplicate-id",
+      "original": "eng73",
+      "assigned": "eng73-2",
+      "text": "PASSAGE: [See Passage for ID eng71]\n\nQUESTION: according to the passag"
+    },
+    {
+      "type": "duplicate-text",
+      "id": "eng73-2",
+      "duplicateOf": "eng73",
+      "text": "PASSAGE: [See Passage for ID eng71]\n\nQUESTION: according to the passag"
+    },
+    {
+      "type": "duplicate-id",
+      "original": "eng74",
+      "assigned": "eng74-2",
+      "text": "PASSAGE: [See Passage for ID eng71]\n\nQUESTION: 'Hue and cry' as used i"
+    },
+    {
+      "type": "duplicate-text",
+      "id": "eng74-2",
+      "duplicateOf": "eng74",
+      "text": "PASSAGE: [See Passage for ID eng71]\n\nQUESTION: 'Hue and cry' as used i"
+    },
+    {
+      "type": "duplicate-id",
+      "original": "eng75",
+      "assigned": "eng75-2",
+      "text": "PASSAGE: [See Passage for ID eng71]\n\nQUESTION: the main idea of the pa"
+    },
+    {
+      "type": "duplicate-text",
+      "id": "eng75-2",
+      "duplicateOf": "eng75",
+      "text": "PASSAGE: [See Passage for ID eng71]\n\nQUESTION: the main idea of the pa"
+    },
+    {
+      "type": "duplicate-id",
+      "original": "eng76",
+      "assigned": "eng76-2",
+      "text": "Choose the expression or word which best completes: The man was very t"
+    },
+    {
+      "type": "duplicate-text",
+      "id": "eng76-2",
+      "duplicateOf": "eng76",
+      "text": "Choose the expression or word which best completes: The man was very t"
+    },
+    {
+      "type": "duplicate-id",
+      "original": "eng77",
+      "assigned": "eng77-2",
+      "text": "Choose the expression or word which best completes: The boy is very cl"
+    },
+    {
+      "type": "duplicate-text",
+      "id": "eng77-2",
+      "duplicateOf": "eng77",
+      "text": "Choose the expression or word which best completes: The boy is very cl"
+    },
+    {
+      "type": "duplicate-id",
+      "original": "eng78",
+      "assigned": "eng78-2",
+      "text": "Choose the expression or word which best completes: The man was very s"
+    },
+    {
+      "type": "duplicate-text",
+      "id": "eng78-2",
+      "duplicateOf": "eng78",
+      "text": "Choose the expression or word which best completes: The man was very s"
+    },
+    {
+      "type": "duplicate-id",
+      "original": "eng79",
+      "assigned": "eng79-2",
+      "text": "Choose the expression or word which best completes: The boy is very wo"
+    },
+    {
+      "type": "duplicate-text",
+      "id": "eng79-2",
+      "duplicateOf": "eng79",
+      "text": "Choose the expression or word which best completes: The boy is very wo"
+    },
+    {
+      "type": "duplicate-id",
+      "original": "eng80",
+      "assigned": "eng80-2",
+      "text": "Choose the expression or word which best completes: The man was very p"
+    },
+    {
+      "type": "duplicate-text",
+      "id": "eng80-2",
+      "duplicateOf": "eng80",
+      "text": "Choose the expression or word which best completes: The man was very p"
+    },
+    {
+      "type": "duplicate-text",
+      "id": "eng108",
+      "duplicateOf": "eng68",
+      "text": "Choose the expression or word which best completes: The man was very s"
+    },
+    {
+      "type": "duplicate-text",
+      "id": "eng135",
+      "duplicateOf": "eng125",
+      "text": "Choose the expression or word which best completes: The man was very s"
+    },
+    {
+      "type": "duplicate-text",
+      "id": "eng171",
+      "duplicateOf": "eng76",
+      "text": "Choose the expression or word which best completes: The man was very t"
+    },
+    {
+      "type": "duplicate-text",
+      "id": "eng175",
+      "duplicateOf": "eng68",
+      "text": "Choose the expression or word which best completes: The man was very s"
+    },
+    {
+      "type": "duplicate-text",
+      "id": "eng185",
+      "duplicateOf": "eng125",
+      "text": "Choose the expression or word which best completes: The man was very s"
+    },
+    {
+      "type": "duplicate-id",
+      "original": "eng211",
+      "assigned": "eng211-2",
+      "text": "The author observes that"
+    },
+    {
+      "type": "duplicate-id",
+      "original": "eng212",
+      "assigned": "eng212-2",
+      "text": "Which of these statements does not express the opinion of the author?"
+    },
+    {
+      "type": "duplicate-id",
+      "original": "eng213",
+      "assigned": "eng213-2",
+      "text": "Establishment of an equilibrium is necessary because"
+    },
+    {
+      "type": "duplicate-id",
+      "original": "eng214",
+      "assigned": "eng214-2",
+      "text": "The phrase 'with an eye to aesthetics' implies that the projects are b"
+    },
+    {
+      "type": "duplicate-id",
+      "original": "eng215",
+      "assigned": "eng215-2",
+      "text": "According to the passage, the university community is currently experi"
+    },
+    {
+      "type": "duplicate-id",
+      "original": "eng216",
+      "assigned": "eng216-2",
+      "text": "Zachariah worked as a"
+    },
+    {
+      "type": "duplicate-id",
+      "original": "eng217",
+      "assigned": "eng217-2",
+      "text": "Which of the following was NOT a quality of Zachariah's character?"
+    },
+    {
+      "type": "duplicate-id",
+      "original": "eng218",
+      "assigned": "eng218-2",
+      "text": "The author suggests that language functions as a"
+    },
+    {
+      "type": "duplicate-id",
+      "original": "eng219",
+      "assigned": "eng219-2",
+      "text": "The term 'global village' describes"
+    },
+    {
+      "type": "duplicate-id",
+      "original": "eng220",
+      "assigned": "eng220-2",
+      "text": "Organic farming is presented in the passage as"
+    },
+    {
+      "type": "duplicate-id",
+      "original": "eng221",
+      "assigned": "eng221-2",
+      "text": "A 'truly educated person' is one who"
+    },
+    {
+      "type": "duplicate-id",
+      "original": "eng222",
+      "assigned": "eng222-2",
+      "text": "The traditional support network in Africa is the"
+    },
+    {
+      "type": "duplicate-id",
+      "original": "eng223",
+      "assigned": "eng223-2",
+      "text": "Stress is called a 'silent killer' because its effects are"
+    },
+    {
+      "type": "duplicate-id",
+      "original": "eng224",
+      "assigned": "eng224-2",
+      "text": "Corruption leads to 'poor infrastructure' because"
+    },
+    {
+      "type": "duplicate-id",
+      "original": "eng225",
+      "assigned": "eng225-2",
+      "text": "The passage identifies water as"
+    },
+    {
+      "type": "duplicate-id",
+      "original": "eng226",
+      "assigned": "eng226-2",
+      "text": "Youth unemployment is linked in the passage to"
+    },
+    {
+      "type": "duplicate-id",
+      "original": "eng227",
+      "assigned": "eng227-2",
+      "text": "The author argues that long-form literature is important for"
+    },
+    {
+      "type": "duplicate-id",
+      "original": "eng228",
+      "assigned": "eng228-2",
+      "text": "A negative byproduct of accessible information mentioned is"
+    },
+    {
+      "type": "duplicate-id",
+      "original": "eng229",
+      "assigned": "eng229-2",
+      "text": "What prevents people from seeking help for mental health?"
+    },
+    {
+      "type": "duplicate-id",
+      "original": "eng230",
+      "assigned": "eng230-2",
+      "text": "The passage suggests that traditional and modern medicine should be"
+    },
+    {
+      "type": "duplicate-id",
+      "original": "eng231",
+      "assigned": "eng231-2",
+      "text": "City resources are strained due to"
+    },
+    {
+      "type": "duplicate-id",
+      "original": "eng232",
+      "assigned": "eng232-2",
+      "text": "Active participation is required for"
+    },
+    {
+      "type": "duplicate-id",
+      "original": "eng233",
+      "assigned": "eng233-2",
+      "text": "Climate change is described as a"
+    },
+    {
+      "type": "duplicate-id",
+      "original": "eng234",
+      "assigned": "eng234-2",
+      "text": "One benefit of reading mentioned is"
+    },
+    {
+      "type": "duplicate-id",
+      "original": "eng235",
+      "assigned": "eng235-2",
+      "text": "The restructuring is aimed at improving"
+    },
+    {
+      "type": "duplicate-id",
+      "original": "eng236",
+      "assigned": "eng236-2",
+      "text": "The girls' attraction to Zachariah might be based on"
+    },
+    {
+      "type": "duplicate-id",
+      "original": "eng237",
+      "assigned": "eng237-2",
+      "text": "Chemical fertilizers are linked to"
+    },
+    {
+      "type": "duplicate-id",
+      "original": "eng238",
+      "assigned": "eng238-2",
+      "text": "The passage implies that schools alone"
+    },
+    {
+      "type": "duplicate-id",
+      "original": "eng239",
+      "assigned": "eng239-2",
+      "text": "The function of the extended family is to"
+    },
+    {
+      "type": "duplicate-id",
+      "original": "eng240",
+      "assigned": "eng240-2",
+      "text": "The 'revolution' in communication refers to"
+    },
+    {
+      "type": "duplicate-id",
+      "original": "eng241",
+      "assigned": "eng241-2",
+      "text": "A physical condition caused by stress is"
+    },
+    {
+      "type": "duplicate-id",
+      "original": "eng242",
+      "assigned": "eng242-2",
+      "text": "Corruption is harmful to society because it"
+    },
+    {
+      "type": "duplicate-id",
+      "original": "eng243",
+      "assigned": "eng243-2",
+      "text": "Water scarcity affects food security because"
+    },
+    {
+      "type": "duplicate-id",
+      "original": "eng244",
+      "assigned": "eng244-2",
+      "text": "The author views the youth as"
+    },
+    {
+      "type": "duplicate-id",
+      "original": "eng245",
+      "assigned": "eng245-2",
+      "text": "The accessibility of information has led to the rise of"
+    },
+    {
+      "type": "duplicate-id",
+      "original": "eng246",
+      "assigned": "eng246-2",
+      "text": "The passage states that mental health is"
+    },
+    {
+      "type": "duplicate-id",
+      "original": "eng247",
+      "assigned": "eng247-2",
+      "text": "Traditional medicine is characterized by its use of"
+    },
+    {
+      "type": "duplicate-id",
+      "original": "eng248",
+      "assigned": "eng248-2",
+      "text": "Slums grow because of"
+    },
+    {
+      "type": "duplicate-id",
+      "original": "eng249",
+      "assigned": "eng249-2",
+      "text": "The electoral process is a part of"
+    },
+    {
+      "type": "duplicate-id",
+      "original": "eng250",
+      "assigned": "eng250-2",
+      "text": "Action to reduce carbon emissions is described as"
+    },
+    {
+      "type": "duplicate-text",
+      "id": "geo64",
+      "duplicateOf": "agr6",
+      "text": "The process of soil formation is known as"
+    },
+    {
+      "type": "duplicate-text",
+      "id": "lit101",
+      "duplicateOf": "lit54",
+      "text": "A poem that expresses the personal feelings or thoughts of a speaker i"
+    },
+    {
+      "type": "duplicate-text",
+      "id": "lit158",
+      "duplicateOf": "lit103",
+      "text": "The use of 'The pen is mightier than the sword' is an example of"
+    },
+    {
+      "type": "duplicate-text",
+      "id": "lit174",
+      "duplicateOf": "lit46",
+      "text": "The dictionary definition of a word is its"
+    },
+    {
+      "type": "duplicate-text",
+      "id": "phy67",
+      "duplicateOf": "chem94",
+      "text": "Which of the following is a primary cell?"
+    },
+    {
+      "type": "duplicate-text",
+      "id": "acc64",
+      "duplicateOf": "acc32",
+      "text": "Which of the following is a nominal account?"
+    },
+    {
+      "type": "duplicate-text",
+      "id": "acc85",
+      "duplicateOf": "com166",
+      "text": "Which of the following is a long-term liability?"
+    },
+    {
+      "type": "duplicate-text",
+      "id": "acc128",
+      "duplicateOf": "acc21",
+      "text": "Which of the following is an intangible asset?"
+    },
+    {
+      "type": "duplicate-text",
+      "id": "acc165",
+      "duplicateOf": "acc76",
+      "text": "Which of the following is a current asset?"
+    },
+    {
+      "type": "duplicate-text",
+      "id": "acc176",
+      "duplicateOf": "acc52",
+      "text": "Which of the following is a book of prime entry?"
+    },
+    {
+      "type": "duplicate-text",
+      "id": "acc190",
+      "duplicateOf": "acc144",
+      "text": "Which of the following is a fictitious asset?"
+    },
+    {
+      "type": "duplicate-text",
+      "id": "acc197",
+      "duplicateOf": "acc149",
+      "text": "Which of the following is a non-current asset?"
+    }
+  ],
+  "stats": [
+    {
+      "subject": "Principles of Accounts",
+      "count": 200,
+      "optionCounts": {
+        "4": 200
+      },
+      "answers": {
+        "C": 29,
+        "B": 147,
+        "A": 23,
+        "D": 1
+      }
+    },
+    {
+      "subject": "Agricultural Science",
+      "count": 207,
+      "optionCounts": {
+        "4": 207
+      },
+      "answers": {
+        "B": 170,
+        "C": 20,
+        "D": 4,
+        "A": 13
+      }
+    },
+    {
+      "subject": "Biology",
+      "count": 400,
+      "optionCounts": {
+        "4": 200,
+        "5": 200
+      },
+      "answers": {
+        "B": 143,
+        "A": 39,
+        "E": 4,
+        "C": 202,
+        "D": 12
+      }
+    },
+    {
+      "subject": "Chemistry",
+      "count": 200,
+      "optionCounts": {
+        "5": 200
+      },
+      "answers": {
+        "C": 158,
+        "D": 5,
+        "B": 33,
+        "A": 3,
+        "E": 1
+      }
+    },
+    {
+      "subject": "Commerce",
+      "count": 200,
+      "optionCounts": {
+        "4": 200
+      },
+      "answers": {
+        "D": 4,
+        "A": 9,
+        "C": 62,
+        "B": 125
+      }
+    },
+    {
+      "subject": "Christian Religious Knowledge",
+      "count": 200,
+      "optionCounts": {
+        "5": 200
+      },
+      "answers": {
+        "C": 42,
+        "B": 133,
+        "A": 20,
+        "D": 5
+      }
+    },
+    {
+      "subject": "Economics",
+      "count": 200,
+      "optionCounts": {
+        "4": 50,
+        "5": 150
+      },
+      "answers": {
+        "B": 116,
+        "C": 70,
+        "A": 11,
+        "D": 3
+      }
+    },
+    {
+      "subject": "English",
+      "count": 310,
+      "optionCounts": {
+        "4": 90,
+        "5": 220
+      },
+      "answers": {
+        "B": 95,
+        "A": 174,
+        "D": 8,
+        "C": 30,
+        "E": 3
+      }
+    },
+    {
+      "subject": "Geography",
+      "count": 200,
+      "optionCounts": {
+        "4": 200
+      },
+      "answers": {
+        "B": 90,
+        "C": 58,
+        "D": 17,
+        "A": 35
+      }
+    },
+    {
+      "subject": "Government",
+      "count": 130,
+      "optionCounts": {
+        "5": 130
+      },
+      "answers": {
+        "D": 6,
+        "E": 1,
+        "C": 36,
+        "B": 72,
+        "A": 15
+      }
+    },
+    {
+      "subject": "Literature in English",
+      "count": 200,
+      "optionCounts": {
+        "4": 200
+      },
+      "answers": {
+        "B": 160,
+        "A": 17,
+        "C": 23
+      }
+    },
+    {
+      "subject": "Mathematics",
+      "count": 200,
+      "optionCounts": {
+        "5": 200
+      },
+      "answers": {
+        "D": 12,
+        "E": 2,
+        "A": 37,
+        "C": 57,
+        "B": 92
+      }
+    },
+    {
+      "subject": "Physics",
+      "count": 200,
+      "optionCounts": {
+        "5": 200
+      },
+      "answers": {
+        "B": 95,
+        "A": 16,
+        "D": 14,
+        "C": 70,
+        "E": 5
+      }
+    }
+  ],
+  "manifest": {
+    "version": 1,
+    "generatedAt": "2026-12-09T20:10:07.606Z",
+    "total": 2847,
+    "subjects": [
+      {
+        "subject": "accounting",
+        "label": "Principles of Accounts",
+        "short": "Accounts",
+        "count": 200,
+        "checksum": "cb87d15c985558ceb19ca91abbd4ceac",
+        "version": 1
+      },
+      {
+        "subject": "agricultural-science",
+        "label": "Agricultural Science",
+        "short": "Agric",
+        "count": 207,
+        "checksum": "109a88787ff461952153c968ed992636",
+        "version": 1
+      },
+      {
+        "subject": "biology",
+        "label": "Biology",
+        "short": "Biology",
+        "count": 400,
+        "checksum": "da178aa872348be5ce83dbd738c8f21e",
+        "version": 1
+      },
+      {
+        "subject": "chemistry",
+        "label": "Chemistry",
+        "short": "Chemistry",
+        "count": 200,
+        "checksum": "a447cbc22a05ff78cd29756d63f87474",
+        "version": 1
+      },
+      {
+        "subject": "commerce",
+        "label": "Commerce",
+        "short": "Commerce",
+        "count": 200,
+        "checksum": "da9bbbea92ce8113f823a5e2a0b44686",
+        "version": 1
+      },
+      {
+        "subject": "crk",
+        "label": "Christian Religious Knowledge",
+        "short": "CRK",
+        "count": 200,
+        "checksum": "fff4ad0cf13108d20d630257a82e9cd3",
+        "version": 1
+      },
+      {
+        "subject": "economics",
+        "label": "Economics",
+        "short": "Economics",
+        "count": 200,
+        "checksum": "a9db288ec25ed96b5c5cce35af31dcea",
+        "version": 1
+      },
+      {
+        "subject": "english",
+        "label": "English",
+        "short": "English",
+        "count": 310,
+        "checksum": "4d72804cd73ddfa8aef6ea7820879d47",
+        "version": 1
+      },
+      {
+        "subject": "geography",
+        "label": "Geography",
+        "short": "Geography",
+        "count": 200,
+        "checksum": "8286aef783b060b864fadae782964ccb",
+        "version": 1
+      },
+      {
+        "subject": "government",
+        "label": "Government",
+        "short": "Government",
+        "count": 130,
+        "checksum": "ea5c8f2365df822b404347c0f84a4d0e",
+        "version": 1
+      },
+      {
+        "subject": "literature",
+        "label": "Literature in English",
+        "short": "Literature",
+        "count": 200,
+        "checksum": "9a5886e8fd7c2fe8a459cb7f1c7df4d7",
+        "version": 1
+      },
+      {
+        "subject": "mathematics",
+        "label": "Mathematics",
+        "short": "Maths",
+        "count": 200,
+        "checksum": "64f30e5cb2ee3a1f0dfcaac6b17914db",
+        "version": 1
+      },
+      {
+        "subject": "physics",
+        "label": "Physics",
+        "short": "Physics",
+        "count": 200,
+        "checksum": "25c67e4861426dddf44af4c125dfe9f8",
+        "version": 1
+      }
+    ]
+  }
+}

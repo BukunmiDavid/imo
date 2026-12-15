@@ -1,0 +1,22 @@
+services:
+  - type: web
+    name: imo
+    runtime: static
+    staticPublishPath: ./landing
+    buildCommand: ""
+    headers:
+      - path: /*
+        name: X-Content-Type-Options
+        value: nosniff
+      - path: /*
+        name: Referrer-Policy
+        value: strict-origin-when-cross-origin
+      - path: /icon.png
+        name: Cache-Control
+        value: public, max-age=86400
+      - path: /favicon.png
+        name: Cache-Control
+        value: public, max-age=86400
+      - path: /styles.css
+        name: Cache-Control
+        value: public, max-age=3600

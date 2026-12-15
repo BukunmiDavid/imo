@@ -1,0 +1,111 @@
+{
+  "version": 1,
+  "generatedAt": "2026-12-09T20:10:07.606Z",
+  "total": 2847,
+  "subjects": [
+    {
+      "subject": "accounting",
+      "label": "Principles of Accounts",
+      "short": "Accounts",
+      "count": 200,
+      "checksum": "cb87d15c985558ceb19ca91abbd4ceac",
+      "version": 1
+    },
+    {
+      "subject": "agricultural-science",
+      "label": "Agricultural Science",
+      "short": "Agric",
+      "count": 207,
+      "checksum": "109a88787ff461952153c968ed992636",
+      "version": 1
+    },
+    {
+      "subject": "biology",
+      "label": "Biology",
+      "short": "Biology",
+      "count": 400,
+      "checksum": "da178aa872348be5ce83dbd738c8f21e",
+      "version": 1
+    },
+    {
+      "subject": "chemistry",
+      "label": "Chemistry",
+      "short": "Chemistry",
+      "count": 200,
+      "checksum": "a447cbc22a05ff78cd29756d63f87474",
+      "version": 1
+    },
+    {
+      "subject": "commerce",
+      "label": "Commerce",
+      "short": "Commerce",
+      "count": 200,
+      "checksum": "da9bbbea92ce8113f823a5e2a0b44686",
+      "version": 1
+    },
+    {
+      "subject": "crk",
+      "label": "Christian Religious Knowledge",
+      "short": "CRK",
+      "count": 200,
+      "checksum": "fff4ad0cf13108d20d630257a82e9cd3",
+      "version": 1
+    },
+    {
+      "subject": "economics",
+      "label": "Economics",
+      "short": "Economics",
+      "count": 200,
+      "checksum": "a9db288ec25ed96b5c5cce35af31dcea",
+      "version": 1
+    },
+    {
+      "subject": "english",
+      "label": "English",
+      "short": "English",
+      "count": 310,
+      "checksum": "4d72804cd73ddfa8aef6ea7820879d47",
+      "version": 1
+    },
+    {
+      "subject": "geography",
+      "label": "Geography",
+      "short": "Geography",
+      "count": 200,
+      "checksum": "8286aef783b060b864fadae782964ccb",
+      "version": 1
+    },
+    {
+      "subject": "government",
+      "label": "Government",
+      "short": "Government",
+      "count": 130,
+      "checksum": "ea5c8f2365df822b404347c0f84a4d0e",
+      "version": 1
+    },
+    {
+      "subject": "literature",
+      "label": "Literature in English",
+      "short": "Literature",
+      "count": 200,
+      "checksum": "9a5886e8fd7c2fe8a459cb7f1c7df4d7",
+      "version": 1
+    },
+    {
+      "subject": "mathematics",
+      "label": "Mathematics",
+      "short": "Maths",
+      "count": 200,
+      "checksum": "64f30e5cb2ee3a1f0dfcaac6b17914db",
+      "version": 1
+    },
+    {
+      "subject": "physics",
+      "label": "Physics",
+      "short": "Physics",
+      "count": 200,
+      "checksum": "25c67e4861426dddf44af4c125dfe9f8",
+      "version": 1
+    }
+  ]
+}
