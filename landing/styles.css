@@ -196,7 +196,9 @@ h2 {
   gap: 10px;
   min-height: 52px;
   padding: 0 22px;
+  border: 0;
   border-radius: 14px;
+  cursor: pointer;
   font-family: var(--font-body);
   font-size: 15px;
   font-weight: 700;
@@ -547,7 +549,7 @@ h2 {
 
 .stats {
   display: grid;
-  grid-template-columns: repeat(4, minmax(0, 1fr));
+  grid-template-columns: repeat(5, minmax(0, 1fr));
   gap: 1px;
   width: min(calc(100% - 2 * var(--pad)), var(--container));
   margin: 0 auto;
@@ -953,6 +955,300 @@ h2 {
   color: rgba(247, 244, 236, 0.65);
 }
 
+/* Scroll lock while the download dialog is open. */
+html.modal-open,
+body.modal-open {
+  overflow: hidden;
+}
+
+/* Download gate dialog */
+.download-dialog {
+  position: fixed;
+  inset: 0;
+  z-index: 100;
+  width: min(calc(100% - 32px), 580px);
+  height: fit-content;
+  max-height: calc(100vh - 32px);
+  max-height: calc(100dvh - 32px);
+  margin: auto;
+  padding: 0;
+  border: 0;
+  border-radius: var(--radius-lg);
+  background: var(--paper);
+  color: var(--ink);
+  box-shadow: var(--shadow);
+  overflow: hidden;
+}
+
+.download-dialog[open] {
+  display: flex;
+  flex-direction: column;
+}
+
+.download-dialog::backdrop {
+  background: rgba(10, 10, 30, 0.64);
+  backdrop-filter: blur(3px);
+  -webkit-backdrop-filter: blur(3px);
+}
+
+.dialog-top {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 14px;
+  padding: clamp(18px, 3.2vw, 24px) clamp(18px, 4vw, 28px) 14px;
+  border-bottom: 1px solid var(--line);
+  background: var(--paper);
+}
+
+.dialog-eyebrow {
+  margin-bottom: 8px;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.16em;
+  color: var(--coral-dark);
+}
+
+.dialog-top h2 {
+  font-size: clamp(1.35rem, 1rem + 1.6vw, 1.75rem);
+  line-height: 1.12;
+  letter-spacing: -0.02em;
+}
+
+.dialog-close {
+  flex: 0 0 auto;
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  padding: 0;
+  border: 1px solid var(--line);
+  border-radius: 50%;
+  background: var(--white);
+  color: var(--ink);
+  cursor: pointer;
+}
+
+.dialog-close:hover {
+  border-color: var(--muted);
+}
+
+.dialog-close svg {
+  width: 20px;
+  height: 20px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 2;
+  stroke-linecap: round;
+}
+
+.dialog-body {
+  padding: 14px clamp(18px, 4vw, 28px) clamp(18px, 3vw, 24px);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+}
+
+.dialog-lede {
+  font-size: 14.5px;
+  line-height: 1.6;
+  color: var(--muted);
+}
+
+.dialog-lede strong {
+  color: var(--ink);
+}
+
+.dialog-form {
+  margin-top: 14px;
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  background: var(--white);
+  overflow: hidden;
+}
+
+.dialog-form iframe {
+  display: block;
+  width: 100%;
+  height: clamp(250px, 44vh, 440px);
+  border: 0;
+  background: var(--white);
+}
+
+.dialog-actions {
+  display: grid;
+  gap: 6px;
+  margin-top: 14px;
+}
+
+.dialog-actions .button {
+  width: 100%;
+}
+
+.dialog-alt {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 44px;
+  padding: 4px 8px;
+  font-size: 13px;
+  font-weight: 600;
+  line-height: 1.4;
+  text-align: center;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  color: var(--coral-dark);
+}
+
+.dialog-alt:hover {
+  color: var(--coral-deep);
+}
+
+.dialog-note {
+  margin-top: 6px;
+  font-size: 12px;
+  line-height: 1.6;
+  color: var(--muted);
+}
+
+.dialog-note a {
+  font-weight: 600;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+  color: var(--coral-dark);
+}
+
+.dialog-note a:hover {
+  color: var(--coral-deep);
+}
+
+/* "Download is starting" fallback after Complete download */
+.download-toast {
+  position: fixed;
+  left: 50%;
+  bottom: clamp(14px, 3vw, 24px);
+  z-index: 90;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 4px 14px;
+  width: max-content;
+  max-width: calc(100% - 24px);
+  padding: 12px 18px;
+  border-radius: 16px;
+  background: var(--ink);
+  color: var(--paper);
+  box-shadow: 0 18px 44px rgba(7, 7, 25, 0.34);
+  font-size: 13.5px;
+  line-height: 1.45;
+  text-align: center;
+  transform: translateX(-50%);
+}
+
+.download-toast[hidden] {
+  display: none;
+}
+
+.download-toast a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 32px;
+  color: var(--amber);
+  font-weight: 700;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+/* Privacy / legal page */
+.legal-wrap {
+  width: min(calc(100% - 2 * var(--pad)), 860px);
+  margin: 0 auto;
+  padding: clamp(28px, 5vw, 56px) 0 clamp(36px, 6vw, 64px);
+}
+
+.legal {
+  padding: clamp(24px, 5vw, 56px);
+  border-radius: var(--radius-lg);
+  background: var(--paper);
+  color: var(--ink);
+  box-shadow: 0 24px 60px rgba(7, 7, 25, 0.25);
+}
+
+.legal .eyebrow {
+  margin-bottom: 12px;
+  color: var(--coral-dark);
+}
+
+.legal h1 {
+  font-size: clamp(2rem, 4vw + 0.6rem, 3rem);
+  line-height: 1.05;
+}
+
+.legal h2 {
+  margin-top: clamp(26px, 3vw, 34px);
+  font-size: clamp(1.2rem, 1.4vw + 0.7rem, 1.5rem);
+  line-height: 1.2;
+  letter-spacing: -0.02em;
+}
+
+.legal p,
+.legal li {
+  max-width: 68ch;
+  font-size: clamp(15px, 1.1vw, 16px);
+  line-height: 1.7;
+  color: var(--muted);
+}
+
+.legal p + p {
+  margin-top: 14px;
+}
+
+.legal h2 + p {
+  margin-top: 12px;
+}
+
+.legal ul {
+  display: grid;
+  gap: 6px;
+  margin: 12px 0;
+  padding-left: 22px;
+}
+
+.legal li::marker {
+  color: var(--coral-dark);
+}
+
+.legal p a,
+.legal li a {
+  font-weight: 600;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  overflow-wrap: anywhere;
+  color: var(--coral-dark);
+}
+
+.legal p a:hover,
+.legal li a:hover {
+  color: var(--coral-deep);
+}
+
+.legal .legal-updated {
+  margin-top: 10px;
+  font-size: 13px;
+}
+
+.legal .legal-lede {
+  margin-top: 22px;
+  font-size: clamp(16px, 1.4vw, 17.5px);
+  color: var(--ink);
+}
+
+.legal .legal-contact {
+  margin-top: clamp(26px, 3vw, 34px);
+  padding-top: 22px;
+  border-top: 1px solid var(--line);
+}
+
 @media (max-width: 1020px) {
   .hero {
     grid-template-columns: minmax(0, 1fr);
@@ -990,6 +1286,14 @@ h2 {
   .paper-card {
     max-width: 560px;
   }
+
+  .stats {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  .stat-downloads {
+    grid-column: span 2;
+  }
 }
 
 @media (max-width: 760px) {
@@ -1008,6 +1312,10 @@ h2 {
 
   .stats {
     grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .stat-downloads {
+    grid-column: 1 / -1;
   }
 
   .steps {

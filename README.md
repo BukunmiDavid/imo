@@ -53,6 +53,19 @@ page links to that exact filename.
 
 ## Landing page
 
-`landing/` is plain HTML and CSS, published by Render as a static site
-(`render.yaml`, publish path `./landing`). Download counts come from the GitHub
-Release asset, not from the page.
+`landing/` is plain HTML, CSS and one small script, published by Render as a
+static site (`render.yaml`, publish path `./landing`).
+
+- The stats bar shows a live **total downloads** count summed across all GitHub
+  Releases (`releases[].assets[].download_count`), cached in `localStorage` for
+  five minutes, with Shields.io as a fallback. The page never invents or
+  optimistically increments the number.
+- Every download button opens a dialog with the embedded Google Form
+  (`IMO Data Sheet`) and a **Complete download** button. Tapping it stores
+  `imo_download_unlocked=1` in `localStorage` and starts the APK download, so
+  repeat downloads on that browser skip the form. The APK itself stays public
+  on GitHub Releases (soft gate).
+- `landing/privacy.html` explains what the form collects and how to request
+  deletion via the repository's GitHub Issues.
+- The form is owned by the project owner and can be edited in Google Forms
+  without redeploying the site.

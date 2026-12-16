@@ -29,7 +29,11 @@
         <a href="#features">Features</a>
         <a href="#inside">What's inside</a>
         <a href="#install">Install</a>
-        <a class="nav-download" href="https://github.com/BukunmiDavid/imo/releases/download/v0.1.0/imo-0.1.0.apk">Download</a>
+        <a
+          class="nav-download"
+          href="https://github.com/BukunmiDavid/imo/releases/download/v0.1.0/imo-0.1.0.apk"
+          data-download
+        >Download</a>
       </nav>
     </header>
 
@@ -48,6 +52,7 @@
               class="button button-primary"
               href="https://github.com/BukunmiDavid/imo/releases/download/v0.1.0/imo-0.1.0.apk"
               rel="noopener"
+              data-download
             >
               <svg viewBox="0 0 24 24" aria-hidden="true">
                 <path d="M12 3v12m0 0 4.5-4.5M12 15l-4.5-4.5M4 17v2a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-2" />
@@ -129,7 +134,7 @@
         </div>
       </section>
 
-      <section class="stats" aria-label="Library numbers">
+      <section class="stats" aria-label="ìmọ̀ at a glance">
         <div class="stat">
           <strong>2,847</strong>
           <span>practice questions</span>
@@ -145,6 +150,10 @@
         <div class="stat">
           <strong>0 MB</strong>
           <span>data needed to practise</span>
+        </div>
+        <div class="stat stat-downloads">
+          <strong id="download-count" aria-live="polite">—</strong>
+          <span>total downloads</span>
         </div>
       </section>
 
@@ -339,6 +348,7 @@
             class="button button-primary"
             href="https://github.com/BukunmiDavid/imo/releases/download/v0.1.0/imo-0.1.0.apk"
             rel="noopener"
+            data-download
           >
             <svg viewBox="0 0 24 24" aria-hidden="true">
               <path d="M12 3v12m0 0 4.5-4.5M12 15l-4.5-4.5M4 17v2a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-2" />
@@ -398,9 +408,80 @@
       <div class="footer-links">
         <a href="https://github.com/BukunmiDavid/imo" rel="noopener">GitHub</a>
         <a href="https://github.com/BukunmiDavid/imo/releases" rel="noopener">Releases</a>
+        <a href="privacy.html">Privacy</a>
         <a href="#top">Back to top</a>
       </div>
       <p class="footer-note">Made for Nigerian students. No account, no noise.</p>
     </footer>
+
+    <dialog
+      id="download-dialog"
+      class="download-dialog"
+      aria-labelledby="download-dialog-title"
+      aria-describedby="download-dialog-desc"
+    >
+      <div class="dialog-top">
+        <div>
+          <p class="dialog-eyebrow">ONE QUICK STEP</p>
+          <h2 id="download-dialog-title">Tell us who’s practising.</h2>
+        </div>
+        <button
+          class="dialog-close"
+          type="button"
+          data-close-dialog
+          aria-label="Close download form"
+        >
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M6 6l12 12M18 6 6 18" />
+          </svg>
+        </button>
+      </div>
+
+      <div class="dialog-body">
+        <p class="dialog-lede" id="download-dialog-desc">
+          Fill the short form below, then tap <strong>Complete download</strong>.
+          We’ll remember this browser, so next time the APK starts straight away.
+        </p>
+
+        <div class="dialog-form">
+          <iframe
+            id="download-form"
+            title="ìmọ̀ download form"
+            data-src="https://docs.google.com/forms/d/e/1FAIpQLSeSQvl0Zt5Fhjkl29YaPDmn8lr2C-aD8f2_2TRMFL0Spzj50g/viewform?embedded=true"
+          ></iframe>
+        </div>
+
+        <div class="dialog-actions">
+          <button class="button button-primary" id="complete-download" type="button">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M12 3v12m0 0 4.5-4.5M12 15l-4.5-4.5M4 17v2a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-2" />
+            </svg>
+            Complete download
+          </button>
+          <a
+            class="dialog-alt"
+            href="https://docs.google.com/forms/d/e/1FAIpQLSeSQvl0Zt5Fhjkl29YaPDmn8lr2C-aD8f2_2TRMFL0Spzj50g/viewform"
+            target="_blank"
+            rel="noopener noreferrer"
+          >Form not loading? Open it in a new tab</a>
+        </div>
+
+        <p class="dialog-note">
+          We ask for your name, email and WhatsApp number, and optionally your
+          city/state and school, only to stay in touch about ìmọ̀. Answers go to a
+          private Google Sheet and are never public or sold.
+          <a href="privacy.html">Read the privacy note</a>.
+        </p>
+      </div>
+    </dialog>
+
+    <div class="download-toast" id="download-toast" role="status" aria-live="polite" hidden>
+      <span>Your download is starting…</span>
+      <a href="https://github.com/BukunmiDavid/imo/releases/download/v0.1.0/imo-0.1.0.apk"
+        >Tap here if it didn’t start</a
+      >
+    </div>
+
+    <script src="script.js" defer></script>
   </body>
 </html>
