@@ -69,7 +69,11 @@
         return digits.length >= 10 && digits.length <= 15;
       },
     },
-    state: { input: document.getElementById("dl-state") },
+    state: {
+      input: document.getElementById("dl-state"),
+      error: document.getElementById("dl-state-error"),
+      validate: (value) => value.trim().length >= 2,
+    },
     school: { input: document.getElementById("dl-school") },
   };
 

@@ -61,7 +61,8 @@ static site (`render.yaml`, publish path `./landing`).
   five minutes, with Shields.io as a fallback. The page never invents or
   optimistically increments the number.
 - Every download button opens a dialog with the questions built into the page
-  (full name, email, WhatsApp number required; state and school optional). The
+  (full name, email, WhatsApp number and city/state required, matching the
+  Google Form; school optional). The
   **Proceed to download** button validates the answers, posts them to the
   linked Google Form's `formResponse` endpoint via a hidden iframe (so rows
   land in the same linked Sheet), stores `imo_download_unlocked=1` in

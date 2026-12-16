@@ -504,15 +504,21 @@
           <div class="field-row">
             <div class="field">
               <label for="dl-state"
-                >State <span class="field-optional">(optional)</span></label
+                >City, State. (E.g Ikeja, Lagos)
+                <span class="field-flag" aria-hidden="true">*</span></label
               >
               <input
                 id="dl-state"
                 name="state"
                 type="text"
-                autocomplete="address-level1"
-                placeholder="e.g. Lagos"
+                autocomplete="address-level2"
+                placeholder="e.g. Ikeja, Lagos"
+                required
+                aria-describedby="dl-state-error"
               />
+              <p class="field-error" id="dl-state-error" hidden>
+                Please enter your city and state.
+              </p>
             </div>
             <div class="field">
               <label for="dl-school"
@@ -528,9 +534,9 @@
           </div>
 
           <p class="dialog-note">
-            We ask for your name, email and WhatsApp number, and optionally your
-            state and school, only to stay in touch about ìmọ̀. Answers go to a
-            private Google Sheet and are never public or sold.
+            We ask for your name, email, WhatsApp number and city/state, and
+            optionally your school, only to stay in touch about ìmọ̀. Answers go
+            to a private Google Sheet and are never public or sold.
             <a href="privacy.html">Read the privacy note</a>.
           </p>
 
