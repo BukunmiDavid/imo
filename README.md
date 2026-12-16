@@ -60,11 +60,16 @@ static site (`render.yaml`, publish path `./landing`).
   Releases (`releases[].assets[].download_count`), cached in `localStorage` for
   five minutes, with Shields.io as a fallback. The page never invents or
   optimistically increments the number.
-- Every download button opens a dialog with the embedded Google Form
-  (`IMO Data Sheet`) and a **Complete download** button. Tapping it stores
-  `imo_download_unlocked=1` in `localStorage` and starts the APK download, so
-  repeat downloads on that browser skip the form. The APK itself stays public
-  on GitHub Releases (soft gate).
+- Every download button opens a dialog with the questions built into the page
+  (full name, email, WhatsApp number required; state and school optional). The
+  **Proceed to download** button validates the answers, posts them to the
+  linked Google Form's `formResponse` endpoint via a hidden iframe (so rows
+  land in the same linked Sheet), stores `imo_download_unlocked=1` in
+  `localStorage` and starts the APK download. Repeat downloads on that browser
+  skip the form. The APK itself stays public on GitHub Releases (soft gate).
+  Entry IDs live in `FORM_ENTRIES` in `landing/script.js`; if a question is
+  recreated in Google Forms, update its ID there. The School question must be
+  a short-answer question in Google Forms for school names to be recorded.
 - `landing/privacy.html` explains what the form collects and how to request
   deletion via the repository's GitHub Issues.
 - The form is owned by the project owner and can be edited in Google Forms

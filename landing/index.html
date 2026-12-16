@@ -439,39 +439,110 @@
 
       <div class="dialog-body">
         <p class="dialog-lede" id="download-dialog-desc">
-          Fill the short form below, then tap <strong>Complete download</strong>.
+          Answer a few quick questions, then tap <strong>Proceed to download</strong>.
           We’ll remember this browser, so next time the APK starts straight away.
         </p>
 
-        <div class="dialog-form">
-          <iframe
-            id="download-form"
-            title="ìmọ̀ download form"
-            data-src="https://docs.google.com/forms/d/e/1FAIpQLSeSQvl0Zt5Fhjkl29YaPDmn8lr2C-aD8f2_2TRMFL0Spzj50g/viewform?embedded=true"
-          ></iframe>
-        </div>
+        <form class="download-form" id="download-form" novalidate>
+          <div class="field">
+            <label for="dl-name"
+              >Full name <span class="field-flag" aria-hidden="true">*</span></label
+            >
+            <input
+              id="dl-name"
+              name="name"
+              type="text"
+              autocomplete="name"
+              placeholder="e.g. Ada Obi"
+              required
+              aria-describedby="dl-name-error"
+            />
+            <p class="field-error" id="dl-name-error" hidden>
+              Please enter your full name.
+            </p>
+          </div>
 
-        <div class="dialog-actions">
-          <button class="button button-primary" id="complete-download" type="button">
-            <svg viewBox="0 0 24 24" aria-hidden="true">
-              <path d="M12 3v12m0 0 4.5-4.5M12 15l-4.5-4.5M4 17v2a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-2" />
-            </svg>
-            Complete download
-          </button>
-          <a
-            class="dialog-alt"
-            href="https://docs.google.com/forms/d/e/1FAIpQLSeSQvl0Zt5Fhjkl29YaPDmn8lr2C-aD8f2_2TRMFL0Spzj50g/viewform"
-            target="_blank"
-            rel="noopener noreferrer"
-          >Form not loading? Open it in a new tab</a>
-        </div>
+          <div class="field">
+            <label for="dl-email"
+              >Email address <span class="field-flag" aria-hidden="true">*</span></label
+            >
+            <input
+              id="dl-email"
+              name="email"
+              type="email"
+              inputmode="email"
+              autocomplete="email"
+              placeholder="you@example.com"
+              required
+              aria-describedby="dl-email-error"
+            />
+            <p class="field-error" id="dl-email-error" hidden>
+              Enter a valid email address.
+            </p>
+          </div>
 
-        <p class="dialog-note">
-          We ask for your name, email and WhatsApp number, and optionally your
-          city/state and school, only to stay in touch about ìmọ̀. Answers go to a
-          private Google Sheet and are never public or sold.
-          <a href="privacy.html">Read the privacy note</a>.
-        </p>
+          <div class="field">
+            <label for="dl-whatsapp"
+              >WhatsApp number
+              <span class="field-flag" aria-hidden="true">*</span></label
+            >
+            <input
+              id="dl-whatsapp"
+              name="whatsapp"
+              type="tel"
+              inputmode="tel"
+              autocomplete="tel"
+              placeholder="e.g. 0803 123 4567"
+              required
+              aria-describedby="dl-whatsapp-error"
+            />
+            <p class="field-error" id="dl-whatsapp-error" hidden>
+              Enter a valid WhatsApp number (10 to 15 digits).
+            </p>
+          </div>
+
+          <div class="field-row">
+            <div class="field">
+              <label for="dl-state"
+                >State <span class="field-optional">(optional)</span></label
+              >
+              <input
+                id="dl-state"
+                name="state"
+                type="text"
+                autocomplete="address-level1"
+                placeholder="e.g. Lagos"
+              />
+            </div>
+            <div class="field">
+              <label for="dl-school"
+                >School <span class="field-optional">(optional)</span></label
+              >
+              <input
+                id="dl-school"
+                name="school"
+                type="text"
+                placeholder="Name of school"
+              />
+            </div>
+          </div>
+
+          <p class="dialog-note">
+            We ask for your name, email and WhatsApp number, and optionally your
+            state and school, only to stay in touch about ìmọ̀. Answers go to a
+            private Google Sheet and are never public or sold.
+            <a href="privacy.html">Read the privacy note</a>.
+          </p>
+
+          <div class="dialog-actions">
+            <button class="button button-primary" id="proceed-download" type="submit">
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M12 3v12m0 0 4.5-4.5M12 15l-4.5-4.5M4 17v2a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-2" />
+              </svg>
+              Proceed to download
+            </button>
+          </div>
+        </form>
       </div>
     </dialog>
 

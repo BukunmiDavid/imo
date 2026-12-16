@@ -3,9 +3,18 @@
 
   const APK_URL =
     "https://github.com/BukunmiDavid/imo/releases/download/v0.1.0/imo-0.1.0.apk";
-  const FORM_VIEW_URL =
-    "https://docs.google.com/forms/d/e/1FAIpQLSeSQvl0Zt5Fhjkl29YaPDmn8lr2C-aD8f2_2TRMFL0Spzj50g/viewform";
-  const FORM_EMBED_URL = `${FORM_VIEW_URL}?embedded=true`;
+  // Answers are posted straight to the linked Google Form (IMO Data Sheet), so
+  // they land in the same linked Google Sheet. If a question is recreated in
+  // Google Forms, its entry ID changes; update the matching ID below.
+  const FORM_RESPONSE_URL =
+    "https://docs.google.com/forms/d/e/1FAIpQLSeSQvl0Zt5Fhjkl29YaPDmn8lr2C-aD8f2_2TRMFL0Spzj50g/formResponse";
+  const FORM_ENTRIES = {
+    name: "entry.1567173024",
+    email: "entry.1718194541",
+    whatsapp: "entry.1054021376",
+    state: "entry.782833523",
+    school: "entry.1901050261",
+  };
   const RELEASES_API =
     "https://api.github.com/repos/BukunmiDavid/imo/releases?per_page=100";
   const SHIELDS_URL =
@@ -37,14 +46,37 @@
   };
 
   const dialog = document.getElementById("download-dialog");
-  const formFrame = document.getElementById("download-form");
-  const completeButton = document.getElementById("complete-download");
+  const form = document.getElementById("download-form");
   const countEl = document.getElementById("download-count");
   const toast = document.getElementById("download-toast");
+
+  const fields = {
+    name: {
+      input: document.getElementById("dl-name"),
+      error: document.getElementById("dl-name-error"),
+      validate: (value) => value.trim().length >= 2,
+    },
+    email: {
+      input: document.getElementById("dl-email"),
+      error: document.getElementById("dl-email-error"),
+      validate: (value) => /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(value.trim()),
+    },
+    whatsapp: {
+      input: document.getElementById("dl-whatsapp"),
+      error: document.getElementById("dl-whatsapp-error"),
+      validate: (value) => {
+        const digits = value.replace(/\D/g, "");
+        return digits.length >= 10 && digits.length <= 15;
+      },
+    },
+    state: { input: document.getElementById("dl-state") },
+    school: { input: document.getElementById("dl-school") },
+  };
 
   let toastTimer = 0;
   let refreshTimers = [];
   let countRequest = null;
+  let postFrame = null;
 
   function isUnlocked() {
     return storage.get(UNLOCK_KEY) === "1";
@@ -57,13 +89,13 @@
 
   function openDialog() {
     if (!dialog) return;
-    if (formFrame && !formFrame.getAttribute("src")) {
-      formFrame.setAttribute("src", formFrame.dataset.src || FORM_EMBED_URL);
-    }
     if (typeof dialog.showModal === "function") {
       if (!dialog.open) dialog.showModal();
     } else {
       dialog.setAttribute("open", "");
+    }
+    for (const field of Object.values(fields)) {
+      if (field.validate) setFieldError(field, false);
     }
     setModalOpen(true);
   }
@@ -97,6 +129,79 @@
     link.click();
     link.remove();
     showToast();
+  }
+
+  /* ---------- Download form (posts answers to the embedded Google Form) ---------- */
+
+  function setFieldError(field, invalid) {
+    if (!field || !field.input || !field.error) return;
+    if (invalid) {
+      field.input.setAttribute("aria-invalid", "true");
+    } else {
+      field.input.removeAttribute("aria-invalid");
+    }
+    field.error.hidden = !invalid;
+  }
+
+  function validateForm() {
+    let firstInvalid = null;
+    for (const field of Object.values(fields)) {
+      if (!field.input || !field.validate) continue;
+      const valid = field.validate(field.input.value);
+      setFieldError(field, !valid);
+      if (!valid && !firstInvalid) firstInvalid = field.input;
+    }
+    if (firstInvalid) {
+      firstInvalid.focus();
+      return false;
+    }
+    return true;
+  }
+
+  // Google Forms has no CORS-enabled submit endpoint, so the answers are posted
+  // through a hidden form targeting a hidden iframe. That records the response
+  // in the linked Sheet without leaving the page.
+  function submitToGoogleForm() {
+    if (!postFrame) {
+      postFrame = document.createElement("iframe");
+      postFrame.name = "imo-form-target";
+      postFrame.title = "ìmọ̀ form submission";
+      postFrame.tabIndex = -1;
+      postFrame.setAttribute("aria-hidden", "true");
+      postFrame.style.cssText =
+        "position:absolute;width:0;height:0;border:0;visibility:hidden;";
+      document.body.appendChild(postFrame);
+    }
+
+    const post = document.createElement("form");
+    post.action = FORM_RESPONSE_URL;
+    post.method = "POST";
+    post.target = "imo-form-target";
+    post.style.display = "none";
+
+    const values = [];
+    for (const [key, entryId] of Object.entries(FORM_ENTRIES)) {
+      const field = fields[key];
+      const value = field && field.input ? field.input.value.trim() : "";
+      if (value) values.push([entryId, value]);
+    }
+    // Extra fields Google Forms uses to accept a direct submission.
+    values.push(
+      ["fvv", "1"],
+      ["pageHistory", "0"]
+    );
+
+    for (const [name, value] of values) {
+      const input = document.createElement("input");
+      input.type = "hidden";
+      input.name = name;
+      input.value = value;
+      post.appendChild(input);
+    }
+
+    document.body.appendChild(post);
+    post.submit();
+    window.setTimeout(() => post.remove(), 1000);
   }
 
   /* ---------- Live total downloads (GitHub Releases + Shields fallback) ---------- */
@@ -220,8 +325,23 @@
     });
   }
 
-  if (completeButton) {
-    completeButton.addEventListener("click", () => {
+  if (form) {
+    for (const field of Object.values(fields)) {
+      if (!field.input || !field.validate) continue;
+      field.input.addEventListener("input", () => {
+        if (
+          field.input.getAttribute("aria-invalid") === "true" &&
+          field.validate(field.input.value)
+        ) {
+          setFieldError(field, false);
+        }
+      });
+    }
+
+    form.addEventListener("submit", (event) => {
+      event.preventDefault();
+      if (!validateForm()) return;
+      submitToGoogleForm();
       storage.set(UNLOCK_KEY, "1");
       closeDialog();
       startDownload();
