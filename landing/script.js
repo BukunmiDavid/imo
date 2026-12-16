@@ -65,6 +65,9 @@
       input: document.getElementById("dl-whatsapp"),
       error: document.getElementById("dl-whatsapp-error"),
       validate: (value) => {
+        // Optional, like the Google Form: blank is fine, but a number that is
+        // typed in must look like a phone number.
+        if (!value.trim()) return true;
         const digits = value.replace(/\D/g, "");
         return digits.length >= 10 && digits.length <= 15;
       },
